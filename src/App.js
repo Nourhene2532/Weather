@@ -1,25 +1,22 @@
-import logo from './logo.svg';
-import './App.css';
+import React from "react";
+import WeatherFormExample from "./components/WeatherFormExample";
+import WeatherObjectExample from "./components/WeatherObjectExample";
 
-function App() {
+export default function App() {
   return (
-    <div className="App">
-      <header className="App-header">
-        <img src={logo} className="App-logo" alt="logo" />
-        <p>
-          Edit <code>src/App.js</code> and save to reload.
-        </p>
-        <a
-          className="App-link"
-          href="https://reactjs.org"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Learn React
-        </a>
-      </header>
+    <div style={{ fontFamily: "Arial, sans-serif", padding: "40px", textAlign: "center" }}>
+      <h1 style={{ color: "#0078D7" }}>🌦️ Application Météo</h1>
+
+      {/* Formulaire interactif */}
+      <div style={{ marginBottom: "50px" }}>
+        <h2>Modifier la météo</h2>
+        <WeatherFormExample />
+      </div>
+
+      {/* Exemple d'objet météo avec useState */}
+      <div>      
+        <WeatherObjectExample />
+      </div>
     </div>
   );
 }
-
-export default App;
